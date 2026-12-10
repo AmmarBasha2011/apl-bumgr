@@ -1,20 +1,20 @@
 {
-  "name": "bumgr",
-  "package": "bumgr",
-  "version": "1.0.0",
-  "title": "مكتبة bumgr للغة APL",
-  "description": "مكتبة bumgr للغة APL. كلمات عربية للغة APL تلف حزمة bumgr.",
-  "entry": "bumgr_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bumgr"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bumgr"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bumgr"
+ "name": "bumgr",
+ "package": "bumgr",
+ "version": "1.0.0",
+ "title": "مكتبة bumgr للغة APL",
+ "description": "إدارة النسخ الاحتياطية لـ restic بأسماء عربية: قراءة الإعدادات وأخطائها.",
+ "entry": "bumgr_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bumgr"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bumgr"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bumgr"
 }
